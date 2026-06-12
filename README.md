@@ -1,0 +1,2 @@
+# gusic
+just bot discord
